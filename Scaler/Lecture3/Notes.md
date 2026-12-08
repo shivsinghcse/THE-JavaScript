@@ -1,0 +1,2 @@
+# Lexical Scope and Closures
+
